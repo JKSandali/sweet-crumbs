@@ -322,3 +322,90 @@ footer h2 {
         font-size: 30px;
     }
 }
+/* Order Section */
+
+.order-section {
+    padding: 70px 10%;
+    background: #fff5f7;
+    text-align: center;
+}
+
+.order-section h2 {
+    font-size: 35px;
+    color: #b85c78;
+    margin-bottom: 10px;
+}
+
+.order-section p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#orderForm {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.order-btn {
+    width: 100%;
+    padding: 15px;
+    background: #c76b89;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: #a94e6c;
+}
+
+#orderMessage {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #26834a;
+}
+
+@media (max-width: 600px) {
+    .order-section {
+        padding: 50px 5%;
+    }
+
+    #orderForm {
+        padding: 20px;
+    }
+}
