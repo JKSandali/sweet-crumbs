@@ -409,3 +409,6 @@ footer h2 {
         padding: 20px;
     }
 }
+.order-section.show {
+    display: block !important;
+}
