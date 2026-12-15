@@ -1,8 +1,8 @@
-// Sweet Crumbs Website JavaScript
+ // Smooth Scrolling
 
-// Smooth scrolling
 document.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', function(e) {
+
         const target = document.querySelector(this.getAttribute('href'));
 
         if (target) {
@@ -15,29 +15,59 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     });
 });
 
-// Welcome message
+
+// Welcome Message
+
 window.addEventListener('load', function() {
-    console.log("Welcome to Sweet Crumbs Cake Shop!");
+    console.log("Welcome to Sweet Crumbs!");
 });
 
-// Cake order buttons
+
+// Cake Order Buttons
+
 document.querySelectorAll('.cake-card a').forEach(button => {
+
     button.addEventListener('click', function(e) {
-        const cakeName = this.closest('.cake-card').querySelector('h3').textContent;
-
-        const phoneNumber = "94771234567";
-
-        const message = "Hello Sweet Crumbs! I would like to order a " + cakeName + ".";
-
-        const whatsappURL = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
 
         e.preventDefault();
 
-        window.open(whatsappURL, '_blank');
+        const cakeName = this.closest('.cake-card')
+                            .querySelector('h3').textContent;
+
+        document.getElementById('cake').value = cakeName;
+
+        document.getElementById('order')
+                .scrollIntoView({ behavior: 'smooth' });
+
     });
+
 });
 
-// Special offer button
+
+// Order Form Submission
+
+document.getElementById('orderForm').addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById('customerName').value;
+    const cake = document.getElementById('cake').value;
+
+    const message = document.getElementById('orderMessage');
+
+    message.innerHTML =
+        "Thank you, " + name +
+        "! Your " + cake +
+        " order has been submitted successfully! 🎂";
+
+    this.reset();
+
+});
+
+
+// Special Offer
+
 document.querySelector('.offers a').addEventListener('click', function() {
     alert("Enjoy 10% OFF on your first cake order!");
 });
+
