@@ -25,6 +25,8 @@ window.addEventListener('load', function() {
 
 // Cake Order Buttons
 
+ // Cake Order Buttons
+
 document.querySelectorAll('.cake-card a').forEach(button => {
 
     button.addEventListener('click', function(e) {
@@ -34,15 +36,19 @@ document.querySelectorAll('.cake-card a').forEach(button => {
         const cakeName = this.closest('.cake-card')
                             .querySelector('h3').textContent;
 
+        const orderSection = document.getElementById('order');
+
         document.getElementById('cake').value = cakeName;
 
-        document.getElementById('order')
-                .scrollIntoView({ behavior: 'smooth' });
+        orderSection.classList.add('show');
+
+        orderSection.scrollIntoView({
+            behavior: 'smooth'
+        });
 
     });
 
 });
-
 
 // Order Form Submission
 
