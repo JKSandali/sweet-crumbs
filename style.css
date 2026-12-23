@@ -474,3 +474,31 @@ footer h2 {
         max-width: 350px;
     }
 }
+/* Custom Cake Image */
+.custom-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custom-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.custom-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .custom-image img {
+        width: 100%;
+        max-width: 350px;
+        height: 300px;
+    }
+}
