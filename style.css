@@ -502,3 +502,38 @@ footer h2 {
         height: 300px;
     }
 }
+.custom-design {
+    background: #fff0f3;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.custom-design h3 {
+    color: #b84c70;
+    margin-bottom: 20px;
+}
+
+.custom-design textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5a9ba;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+    margin: 10px 0 20px;
+}
+
+.custom-design input[type="file"] {
+    display: block;
+    margin-top: 12px;
+    padding: 10px;
+}
+
+.image-preview img {
+    max-width: 250px;
+    max-height: 250px;
+    margin-top: 15px;
+    border-radius: 12px;
+    object-fit: cover;
+}
