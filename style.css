@@ -412,3 +412,65 @@ footer h2 {
 .order-section.show {
     display: block !important;
 }
+.custom-cake {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 70px 10%;
+    background: #fff0f3;
+    gap: 40px;
+}
+
+.custom-content {
+    max-width: 500px;
+}
+
+.custom-content span {
+    color: #d46a85;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.custom-content h2 {
+    font-size: 38px;
+    color: #713b4b;
+    margin: 15px 0;
+}
+
+.custom-content p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.custom-btn {
+    display: inline-block;
+    background: #d46a85;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+.custom-btn:hover {
+    background: #a94362;
+}
+
+.custom-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .custom-cake {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .custom-image img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
