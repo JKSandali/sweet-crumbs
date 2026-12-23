@@ -537,3 +537,37 @@ footer h2 {
     border-radius: 12px;
     object-fit: cover;
 }
+#customCakeDetails {
+    background: #fff0f3;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px 0;
+    border: 1px solid #f2c5d1;
+}
+
+#customCakeDetails h3 {
+    color: #b84c70;
+    margin-bottom: 20px;
+}
+
+#customCakeDetails textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5a9ba;
+    border-radius: 8px;
+    margin: 10px 0 20px;
+    box-sizing: border-box;
+}
+
+#customCakeDetails input[type="file"] {
+    display: block;
+    margin-top: 12px;
+}
+
+.image-preview img {
+    width: 220px;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 15px;
+}
